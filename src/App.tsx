@@ -62,6 +62,7 @@ const PROJECTS: Project[] = [
     description:
       'Developing a live network monitoring and SOC console that captures packets, detects anomalous traffic in real time using Isolation Forest, and persists alerts in PostgreSQL/SQLite.',
     stack: ['Python', 'Scapy', 'Isolation Forest', 'PostgreSQL', 'SQLite'],
+    github: 'https://github.com/Prabhanjan008/NEXUS-NDR',
   },
   {
     title: 'CyberNet',
@@ -245,11 +246,16 @@ const NAV_LINKS = [
 ]
 
 export default function App() {
-  const [dark, setDark] = useState(false)
+  const [dark, setDark] = useState(() => {
+    if (typeof window === 'undefined') return true
+    const saved = localStorage.getItem('theme')
+    return saved ? saved === 'dark' : true
+  })
   const [mobileNavOpen, setMobileNavOpen] = useState(false)
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark)
+    localStorage.setItem('theme', dark ? 'dark' : 'light')
   }, [dark])
 
   return (
