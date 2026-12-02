@@ -435,9 +435,8 @@ export default function App() {
                 My hands-on work spans Python development, network traffic analysis, penetration testing, and
                 machine-learning-based anomaly detection. I enjoy turning complex security challenges into practical,
                 automated tools. I&apos;m actively seeking internships and real-world opportunities in{' '}
-                <strong className='text-foreground'>cybersecurity</strong>,{' '}
-                <strong className='text-foreground'>AI security</strong>, and{' '}
-                <strong className='text-foreground'>software engineering</strong>.
+                <strong className='text-foreground'>cybersecurity</strong> and{' '}
+                <strong className='text-foreground'>AI security</strong>.
               </p>
 
               <div className='flex flex-wrap gap-3 pt-1 text-sm'>
@@ -716,7 +715,7 @@ export default function App() {
               <span className='text-muted-foreground text-xs font-semibold tracking-widest uppercase'>Get in Touch</span>
               <h2 className='text-3xl font-bold tracking-tight sm:text-4xl'>Let&apos;s build something secure together</h2>
               <p className='text-muted-foreground leading-relaxed'>
-                Actively seeking internships and opportunities in cybersecurity, AI security, and software engineering.
+                Actively seeking internships and opportunities in cybersecurity and AI security.
                 Feel free to reach out!
               </p>
             </div>
