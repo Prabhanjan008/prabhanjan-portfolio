@@ -63,12 +63,12 @@ const PROJECTS: Project[] = [
     stack: ['Python', 'Scapy', 'Isolation Forest', 'PostgreSQL', 'SQLite'],
   },
   {
-    title: 'AI-Based Intrusion Detection System (IDS)',
-    category: 'AI / Cybersecurity',
+    title: 'CyberNet',
+    category: 'Cybersecurity / Web Platform',
     description:
-      'Machine Learning-based intrusion detection system using Isolation Forest trained and evaluated on KDDTrain+ and KDDTest+ datasets to flag anomalous network traffic patterns.',
-    stack: ['Python', 'Scikit-learn', 'Isolation Forest', 'KDD Dataset'],
-    github: 'https://github.com/Prabhanjan008/AI-Based-IDS',
+      'TypeScript-based cybersecurity platform built to explore network security concepts, threat monitoring, and interactive security workflows.',
+    stack: ['TypeScript', 'React', 'Cybersecurity', 'Networking'],
+    github: 'https://github.com/Prabhanjan008/CyberNet',
   },
   {
     title: 'Tello Drone Control & Network Analysis',
