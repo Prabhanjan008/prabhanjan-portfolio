@@ -2,7 +2,7 @@
 
 Personal portfolio for **Prabhanjan More** — BCA (Data Hons.) student with a Minor in Cybersecurity at Chanakya University (CGPA 8.89).
 
-**Live Site:** https://professional-portfolio-kzrq.onrender.com
+**Live Site:** https://prabhanjan-portfolio-steel.vercel.app/
 
 ## Tech Stack
 - **React 19 + TypeScript + Vite 6**
