@@ -1,272 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prabhanjan More | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-</head>
-
-<body>
-
-    <nav class="navbar">
-        <div class="logo">Prabhanjan<span>.</span></div>
-        <ul class="nav-links">
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="menu-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
-    </nav>
-
-    <section id="hero" class="hero section">
-        <div class="hero-content">
-            <h3>Hello, I'm</h3>
-            <h1>Prabhanjan More</h1>
-            <p>Student | Technology & Problem Solving</p>
-            <p class="tagline-sub">Learning data analysis and cybersecurity fundamentals</p>
-
-            <div class="cta-container">
-                <a href="#projects" class="btn">View Projects</a>
-                <a href="images/resume.png" target="_blank" class="btn btn-outline" style="margin-left: 10px;">Download
-                    Resume</a>
-            </div>
-
-            <div class="social-icons">
-                <a href="https://github.com/Prabhanjan008" target="_blank" class="social-icon"><i
-                        class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/prabhanjan-more-911117290" target="_blank" class="social-icon"><i
-                        class="fab fa-linkedin"></i></a>
-                <a href="https://www.instagram.com/" target="_blank" class="social-icon"><i
-                        class="fab fa-instagram"></i></a>
-            </div>
-        </div>
-        <div class="hero-img">
-            <div class="img-container profile-img">
-                <img src="images/profile.jpg" alt="Prabhanjan More">
-            </div>
-        </div>
-    </section>
-
-    <!-- Alternating .section-dark class for visual separation -->
-    <section id="about" class="about section section-dark">
-        <h2 class="section-title">About <span>Me</span></h2>
-        <div class="about-container">
-            <div class="about-text">
-                <p>
-                    I’m <strong>Prabhanjan</strong>, a Computer Science student with a minor in
-                    <strong>Cybersecurity</strong>,
-                    driven by curiosity and a strong interest in how digital systems are built, optimized, and secured.
-                    I enjoy working at the intersection of software, networking, and security, where logical thinking
-                    and problem-solving play a key role.
-                </p>
-                <p>
-                    My academic journey has given me hands-on experience in programming, data analysis, Linux systems,
-                    and network security concepts.
-                    I enjoy breaking down complex technical problems into structured, understandable solutions and
-                    applying theory to real-world scenarios through projects.
-                </p>
-                <p>
-                    I believe consistent learning, practical implementation, and attention to detail are essential for
-                    growth in technology.
-                    My goal is to continuously improve my skills and contribute to building secure, efficient, and
-                    reliable systems.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="skills section">
-        <h2 class="section-title">My <span>Skills</span></h2>
-        <div class="skills-container">
-            <div class="skill-card">
-                <i class="fas fa-laptop-code"></i>
-                <h3>Programming</h3>
-                <p>C, Python, R</p>
-            </div>
-            <div class="skill-card">
-                <i class="fas fa-terminal"></i>
-                <h3>Systems & OS</h3>
-                <p>Linux, Shell Scripting</p>
-            </div>
-            <div class="skill-card">
-                <i class="fas fa-user-shield"></i>
-                <h3>Cybersecurity</h3>
-                <p>Network Security, Encryption, Incident Response</p>
-            </div>
-            <div class="skill-card">
-                <i class="fas fa-chart-bar"></i>
-                <h3>Data Analysis</h3>
-                <p>EDA, Preprocessing, Regression Models</p>
-            </div>
-            <div class="skill-card">
-                <i class="fas fa-tools"></i>
-                <h3>Tools</h3>
-                <p>Git, VS Code, RStudio, Linux Terminal</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="projects section section-dark">
-        <h2 class="section-title">My <span>Projects</span></h2>
-        <!-- No subtitle here to keep it cleaner as per brief -->
-
-        <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card" onclick="window.open('https://github.com/Prabhanjan008/Tello-Drone-Network-Control', '_blank')" title="View on GitHub" style="cursor: pointer; transition: transform 0.3s ease;">
-                <div class="project-info">
-                    <h3>Tello Drone Network Control <i class="fab fa-github" style="font-size: 0.9em; margin-left: 5px;"></i></h3>
-                    <span class="category">Networking / Cybersecurity</span>
-                    <p>Demonstrated network-based remote control and analysis of the Ryze Tello drone. Analyzed network communication, performed UDP port scanning, controlled the drone using the official SDK, and evaluated multi-controller limitations.</p>
-                    <div class="project-details">
-                        <p class="tech-stack"><strong>Tools:</strong> Python, Wireshark, Nmap, Windows CMD</p>
-                        <ul class="key-learnings">
-                            <li>Ping connectivity & UDP scanning</li>
-                            <li>SDK-based takeoff and landing</li>
-                            <li>Network communication analysis</li>
-                            <li>Multi-controller behavior analysis</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card" onclick="window.open('https://github.com/Prabhanjan008/digital-forensics-autopsy', '_blank')" title="View on GitHub" style="cursor: pointer; transition: transform 0.3s ease;">
-                <div class="project-info">
-                    <h3>Digital Forensic Investigation using Autopsy <i class="fab fa-github" style="font-size: 0.9em; margin-left: 5px;"></i></h3>
-                    <span class="category">Cybersecurity / Digital Forensics</span>
-                    <p>Performed a detailed forensic analysis on disk image files using Autopsy to recover deleted
-                        files, analyze web activity, identify USB connections, and examine system artefacts. The
-                        investigation focused on understanding user actions and verifying whether suspicious or
-                        anti-forensic behavior occurred.</p>
-                    <div class="project-details">
-                        <p class="tech-stack"><strong>Tools:</strong> Autopsy, Disk Image Analysis, Digital Forensics
-                        </p>
-                        <ul class="key-learnings">
-                            <li>Disk image investigation</li>
-                            <li>Deleted file recovery</li>
-                            <li>Web & USB artefact analysis</li>
-                            <li>Evidence documentation</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card" onclick="window.open('https://github.com/Prabhanjan008/forensic-timeline-analysis', '_blank')" title="View on GitHub" style="cursor: pointer; transition: transform 0.3s ease;">
-                <div class="project-info">
-                    <h3>Timeline & User Activity Reconstruction <i class="fab fa-github" style="font-size: 0.9em; margin-left: 5px;"></i></h3>
-                    <span class="category">Cybersecurity / System Analysis</span>
-                    <p>Reconstructed system timelines to analyze periods of high user activity, including file access,
-                        deletions, program execution, and USB usage. Linked system actions with user accounts to
-                        understand behavior patterns and verify absence of data theft.</p>
-                    <div class="project-details">
-                        <p class="tech-stack"><strong>Tools:</strong> Autopsy, Timeline Analysis, System Artefacts</p>
-                        <ul class="key-learnings">
-                            <li>Timeline reconstruction</li>
-                            <li>User behavior analysis</li>
-                            <li>USB and registry artefacts</li>
-                            <li>Incident investigation methodology</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="project-card" onclick="window.open('https://github.com/Prabhanjan008/rsvp-cloud-application', '_blank')" title="View on GitHub" style="cursor: pointer; transition: transform 0.3s ease;">
-                <div class="project-info">
-                    <h3>RSVP Cloud Application (AWS) <i class="fab fa-github" style="font-size: 0.9em; margin-left: 5px;"></i></h3>
-                    <span class="category">Cloud Computing / Web Development</span>
-                    <p>Built and deployed a cloud-based RSVP web application using AWS services. The application accepts
-                        user responses via a web form, stores data in an RDS MySQL database, and runs on a Node.js
-                        backend hosted on an EC2 instance.</p>
-                    <div class="project-details">
-                        <p class="tech-stack"><strong>Stack:</strong> AWS EC2, AWS RDS (MySQL), Node.js, Express.js,
-                            HTML</p>
-                        <ul class="key-learnings">
-                            <li>Cloud deployment</li>
-                            <li>EC2 ↔ RDS integration</li>
-                            <li>Backend development</li>
-                            <li>Database connectivity</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 5 -->
-            <div class="project-card" onclick="window.open('https://github.com/Prabhanjan008/android-camera-app', '_blank')" title="View on GitHub" style="cursor: pointer; transition: transform 0.3s ease;">
-                <div class="project-info">
-                    <h3>Android Camera Launch Application <i class="fab fa-github" style="font-size: 0.9em; margin-left: 5px;"></i></h3>
-                    <span class="category">Mobile Application Development</span>
-                    <p>Developed an Android application using Kotlin that allows users to log in and access the device
-                        camera. Captured images are displayed within the application, demonstrating camera integration
-                        and activity lifecycle handling.</p>
-                    <div class="project-details">
-                        <p class="tech-stack"><strong>Stack:</strong> Kotlin, XML, Android Studio, Android Camera API
-                        </p>
-                        <ul class="key-learnings">
-                            <li>Android UI design</li>
-                            <li>Camera permissions & intents</li>
-                            <li>Activity lifecycle management</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 6 -->
-            <div class="project-card" onclick="window.open('https://github.com/Prabhanjan008/Virtual-IoT-Digital-Twin', '_blank')" title="View on GitHub" style="cursor: pointer; transition: transform 0.3s ease;">
-                <div class="project-info">
-                    <h3>Virtual IoT Digital Twin Dashboard <i class="fab fa-github" style="font-size: 0.9em; margin-left: 5px;"></i></h3>
-                    <span class="category">IoT / Data Visualization</span>
-                    <p>Designed a Streamlit-based dashboard to visualize IoT device data and simulate a digital twin
-                        environment for monitoring virtual fleets and sensor outputs.</p>
-                    <div class="project-details">
-                        <p class="tech-stack"><strong>Stack:</strong> Python, Streamlit, IoT Concepts</p>
-                        <ul class="key-learnings">
-                            <li>IoT data handling</li>
-                            <li>Dashboard development</li>
-                            <li>Digital twin fundamentals</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="looking-for" class="looking-for section">
-        <h2 class="section-title">What I'm <span>Looking For</span></h2>
-        <div class="looking-content">
-            <p>
-                I’m actively seeking opportunities to learn, collaborate, and gain real-world exposure in
-                <strong>software development</strong>, <strong>cybersecurity</strong>, or <strong>data-driven
-                    roles</strong>.
-                I’m especially interested in environments that value problem-solving, learning, and hands-on experience.
-            </p>
-        </div>
-    </section>
-
-    <section id="contact" class="contact section section-dark">
-        <h2 class="section-title">Contact <span>Me</span></h2>
-        <form class="contact-form">
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <textarea placeholder="Your Message" rows="6" required></textarea>
-            <button type="submit" class="btn">Send Message</button>
-        </form>
-    </section>
-
-    <footer>
-        <p>Copyright &copy; 2026 Prabhanjan More.</p>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prabhanjan More | Cybersecurity &amp; AI Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Prabhanjan More — BCA (Data Hons.) student with a Minor in Cybersecurity at Chanakya University (CGPA 8.89), specializing in NDR, Penetration Testing, and AI Security."
+    />
+    <meta property="og:title" content="Prabhanjan More | Cybersecurity & AI Portfolio" />
+    <meta
+      property="og:description"
+      content="Cybersecurity & AI Engineer building AI-driven intrusion detection systems, real-time SOC consoles, and penetration testing tools."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/profile.jpg" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171717'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fafafa' font-family='Inter,sans-serif' font-weight='700' font-size='16'%3EP%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-background text-foreground antialiased selection:bg-primary/15 selection:text-primary">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
