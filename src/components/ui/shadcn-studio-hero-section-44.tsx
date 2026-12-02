@@ -621,8 +621,8 @@ export const HeroSection44 = ({
   return (
     <section className={cn('bg-background text-foreground overflow-x-clip lg:relative', className)}>
       <div className='max-sm:pt-6 max-sm:pb-8 sm:py-16 lg:pt-32 lg:pb-24'>
-        <div className='mx-auto max-w-5xl px-4 sm:px-6 lg:px-8'>
-          <div className='space-y-5 sm:space-y-6 lg:max-w-lg'>
+        <div className='mx-auto max-w-6xl px-4 sm:px-6 lg:px-8'>
+          <div className='space-y-5 sm:space-y-6 lg:max-w-xl'>
             <span className='bg-card text-primary border-border inline-flex h-6.5 w-fit items-center gap-1 rounded-full border px-2.5 text-xs font-medium'>
               <span className='relative inline-flex size-1.5' aria-hidden='true'>
                 <span className='bg-primary/40 absolute -inset-0.5 rounded-full opacity-75 motion-safe:animate-[ping_1.8s_cubic-bezier(0,0,0.2,1)_infinite]' />
@@ -631,11 +631,11 @@ export const HeroSection44 = ({
               {availabilityLabel}
             </span>
 
-            <h1 className='mb-2 text-3xl font-semibold tracking-tight sm:text-5xl lg:text-[60px] lg:leading-[1.15] lg:font-bold'>
+            <h1 className='mb-2 text-3xl font-semibold tracking-tight sm:text-5xl lg:text-[54px] lg:leading-[1.15] lg:font-bold'>
               <span className='block'>
                 <GreetingWord greetings={greetings} />
               </span>
-              <span className='block'>I am {name} 👋🏻</span>
+              <span className='block sm:whitespace-nowrap'>I am {name} 👋🏻</span>
             </h1>
 
             <p className='text-muted-foreground text-lg font-medium sm:text-2xl lg:text-3xl'>{role}</p>
@@ -680,10 +680,10 @@ export const HeroSection44 = ({
         className='mx-auto mt-8 aspect-4/5 w-full max-w-80 max-lg:hidden lg:absolute lg:-top-31 lg:right-0 lg:left-0 lg:z-10 lg:mt-0 lg:aspect-auto lg:h-182 lg:max-w-none'
       />
 
-      <div className='relative mx-auto mt-10 mb-10 w-full max-w-5xl'>
+      <div className='relative mx-auto mt-10 mb-10 w-full max-w-6xl'>
         <div className='from-background pointer-events-none absolute inset-y-0 left-0 z-1 w-16 bg-linear-to-r to-transparent sm:w-35' />
         <div className='from-background pointer-events-none absolute inset-y-0 right-0 z-1 w-16 bg-linear-to-l to-transparent sm:w-35' />
-        <div className='mx-auto w-full max-w-5xl overflow-hidden'>
+        <div className='mx-auto w-full max-w-6xl overflow-hidden'>
           <LogoMarquee logos={brandLogos} />
         </div>
       </div>

@@ -23,6 +23,7 @@ import {
 } from 'lucide-react'
 import HeroSection44 from '@/components/ui/shadcn-studio-hero-section-44'
 import type { BrandLogo } from '@/components/ui/shadcn-studio-hero-section-44'
+import TopoField from '@/components/ui/topo-field'
 
 type Project = {
   title: string
@@ -252,10 +253,19 @@ export default function App() {
   }, [dark])
 
   return (
-    <div className='bg-background text-foreground min-h-screen transition-colors duration-300'>
+    <div className='text-foreground relative min-h-screen transition-colors duration-300'>
+      {/* Animated WebGL Topographic Background */}
+      <TopoField
+        mode={dark ? 'dark' : 'light'}
+        speed={0.65}
+        opacity={dark ? 0.55 : 0.65}
+        className='pointer-events-none fixed inset-0 z-0'
+      />
+
+      <div className='relative z-10'>
       {/* Sticky Navbar */}
       <header className='bg-background/80 border-border sticky top-0 z-40 border-b backdrop-blur-md'>
-        <div className='mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6 lg:px-8'>
+        <div className='mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8'>
           <a href='#top' className='text-lg font-bold tracking-tight'>
             Prabhanjan More<span className='text-muted-foreground'>.</span>
           </a>
@@ -373,7 +383,7 @@ export default function App() {
       {/* Hero Section with 3D Hanging ID Card */}
       <div id='top'>
         {/* Mobile/Tablet Profile Fallback (shown below lg where 3D ID card is hidden) */}
-        <div className='mx-auto flex max-w-5xl items-center gap-4 px-4 pt-8 sm:px-6 lg:hidden'>
+        <div className='mx-auto flex max-w-6xl items-center gap-4 px-4 pt-8 sm:px-6 lg:hidden'>
           <img
             src='/images/profile.jpg'
             alt='Prabhanjan More'
@@ -395,12 +405,13 @@ export default function App() {
           downloadAction={{ label: 'Download CV', href: '/Prabhanjan_More_Resume.pdf' }}
           connectAction={{ label: "Let's connect", href: '#contact' }}
           brandLogos={TECH_STACK_LOGOS}
+          className='bg-transparent'
         />
       </div>
 
       {/* About & Education */}
       <section id='about' className='border-border border-t-2 py-14 sm:py-16'>
-        <div className='mx-auto max-w-5xl px-4 sm:px-6 lg:px-8'>
+        <div className='mx-auto max-w-6xl px-4 sm:px-6 lg:px-8'>
           <div className='mb-8 space-y-2'>
             <span className='text-muted-foreground text-xs font-semibold tracking-widest uppercase'>About Me</span>
             <h2 className='text-3xl font-bold tracking-tight sm:text-4xl'>Securing systems with code &amp; AI</h2>
@@ -478,7 +489,7 @@ export default function App() {
 
       {/* Certifications */}
       <section id='certifications' className='border-border border-t-2 py-14 sm:py-16'>
-        <div className='mx-auto max-w-5xl px-4 sm:px-6 lg:px-8'>
+        <div className='mx-auto max-w-6xl px-4 sm:px-6 lg:px-8'>
           <div className='mb-10 space-y-2'>
             <span className='text-muted-foreground text-xs font-semibold tracking-widest uppercase'>Verified Credentials</span>
             <h2 className='text-3xl font-bold tracking-tight sm:text-4xl'>Certifications</h2>
@@ -532,7 +543,7 @@ export default function App() {
 
       {/* Skills */}
       <section id='skills' className='border-border border-t-2 py-14 sm:py-16'>
-        <div className='mx-auto max-w-5xl px-4 sm:px-6 lg:px-8'>
+        <div className='mx-auto max-w-6xl px-4 sm:px-6 lg:px-8'>
           <div className='mb-10 space-y-2'>
             <span className='text-muted-foreground text-xs font-semibold tracking-widest uppercase'>Capabilities</span>
             <h2 className='text-3xl font-bold tracking-tight sm:text-4xl'>Skills &amp; Toolkit</h2>
@@ -575,7 +586,7 @@ export default function App() {
 
       {/* Projects */}
       <section id='projects' className='border-border border-t-2 py-14 sm:py-16'>
-        <div className='mx-auto max-w-5xl px-4 sm:px-6 lg:px-8'>
+        <div className='mx-auto max-w-6xl px-4 sm:px-6 lg:px-8'>
           <div className='mb-10 flex flex-wrap items-end justify-between gap-4'>
             <div className='space-y-2'>
               <span className='text-muted-foreground text-xs font-semibold tracking-widest uppercase'>Selected Work</span>
@@ -655,7 +666,7 @@ export default function App() {
 
       {/* Participation & Achievements */}
       <section id='achievements' className='border-border border-t-2 py-14 sm:py-16'>
-        <div className='mx-auto max-w-5xl px-4 sm:px-6 lg:px-8'>
+        <div className='mx-auto max-w-6xl px-4 sm:px-6 lg:px-8'>
           <div className='mb-10 space-y-2'>
             <span className='text-muted-foreground text-xs font-semibold tracking-widest uppercase'>Highlights</span>
             <h2 className='text-3xl font-bold tracking-tight sm:text-4xl'>Participation &amp; Achievements</h2>
@@ -693,7 +704,7 @@ export default function App() {
 
       {/* Contact */}
       <section id='contact' className='border-border border-t-2 py-14 sm:py-16'>
-        <div className='mx-auto max-w-5xl px-4 sm:px-6 lg:px-8'>
+        <div className='mx-auto max-w-6xl px-4 sm:px-6 lg:px-8'>
           <div className='grid gap-10 lg:grid-cols-2'>
             <div className='space-y-4'>
               <span className='text-muted-foreground text-xs font-semibold tracking-widest uppercase'>Get in Touch</span>
@@ -781,13 +792,14 @@ export default function App() {
 
       {/* Footer */}
       <footer className='border-border border-t py-8'>
-        <div className='text-muted-foreground mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 text-sm sm:px-6 lg:px-8'>
+        <div className='text-muted-foreground mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 text-sm sm:px-6 lg:px-8'>
           <p>&copy; {new Date().getFullYear()} Prabhanjan More. All rights reserved.</p>
           <a href='/Prabhanjan_More_Resume.pdf' target='_blank' rel='noreferrer' className='hover:text-foreground transition-colors'>
             View Resume (PDF)
           </a>
         </div>
       </footer>
+      </div>
     </div>
   )
 }
