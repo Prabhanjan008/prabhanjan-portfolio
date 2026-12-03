@@ -29,7 +29,10 @@ type Project = {
   title: string
   category: string
   status?: string
+  summary: string
   description: string
+  highlights: string[]
+  image: string
   stack: string[]
   github?: string
   demo?: string
@@ -58,64 +61,120 @@ const PROJECTS: Project[] = [
   {
     title: 'NEXUS-NDR – Network Detection & Response SOC Console',
     category: 'Network Security / SOC',
-    status: 'In Progress',
+    status: 'Completed',
+    summary: 'Real-time packet capture, Isolation Forest anomaly detection, and SOC alert console.',
     description:
-      'Developing a live network monitoring and SOC console that captures packets, detects anomalous traffic in real time using Isolation Forest, and persists alerts in PostgreSQL/SQLite.',
+      'Built a live Network Detection and Response (NDR) SOC console that captures network packets with Scapy, detects anomalous traffic in real time using Isolation Forest, and persists security alerts in PostgreSQL/SQLite for investigation.',
+    highlights: [
+      'Live packet capture and flow extraction using Scapy',
+      'Unsupervised anomaly detection powered by Isolation Forest',
+      'Persistent alert logging & SOC triage backed by PostgreSQL/SQLite',
+    ],
+    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80',
     stack: ['Python', 'Scapy', 'Isolation Forest', 'PostgreSQL', 'SQLite'],
     github: 'https://github.com/Prabhanjan008/NEXUS-NDR',
   },
   {
     title: 'CyberNet',
     category: 'Cybersecurity / Web Platform',
+    summary: 'Interactive TypeScript platform for network security concepts and threat monitoring.',
     description:
-      'TypeScript-based cybersecurity platform built to explore network security concepts, threat monitoring, and interactive security workflows.',
+      'TypeScript-based cybersecurity platform built to explore network security concepts, threat monitoring, and interactive security workflows in a modern web interface.',
+    highlights: [
+      'Modular TypeScript + React architecture',
+      'Interactive network & threat monitoring workflows',
+      'Built for clear visualization of security concepts',
+    ],
+    image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80',
     stack: ['TypeScript', 'React', 'Cybersecurity', 'Networking'],
     github: 'https://github.com/Prabhanjan008/CyberNet',
   },
   {
     title: 'Tello Drone Control & Network Analysis',
     category: 'Networking / Cybersecurity',
+    summary: 'Python SDK drone control paired with Wireshark & Nmap traffic analysis.',
     description:
-      'Controlled a Ryze Tello drone via Python SDK while performing deep packet capture, UDP port scanning, and multi-controller network traffic analysis with Wireshark and Nmap.',
+      'Controlled a Ryze Tello drone via the official Python SDK while performing deep packet capture, UDP port scanning, and multi-controller network traffic analysis with Wireshark and Nmap.',
+    highlights: [
+      'Programmatic flight control using Python & Ryze Tello UDP SDK',
+      'Wireshark packet inspection and Nmap UDP port reconnaissance',
+      'Evaluated multi-controller session and security behavior',
+    ],
+    image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=900&q=80',
     stack: ['Python', 'Ryze Tello SDK', 'Wireshark', 'Nmap'],
     github: 'https://github.com/Prabhanjan008/Tello-Drone-Network-Control',
   },
   {
     title: 'AI-Based Penetration Testing Assistant',
     category: 'AI / Offensive Security',
+    summary: 'LLM-assisted recon, Nmap scanning, SSL analysis, and web security checks.',
     description:
       'Built an AI-assisted penetration testing tool combining Groq API, Nmap, SSL analysis, and automated web security checks to streamline reconnaissance and vulnerability assessment.',
+    highlights: [
+      'Automated Nmap reconnaissance and SSL/TLS configuration auditing',
+      'Groq API integration for fast vulnerability summarization',
+      'Streamlines initial web security assessment workflows',
+    ],
+    image: 'https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=900&q=80',
     stack: ['Python', 'Groq API', 'Nmap', 'SSL Analysis', 'Web Security'],
   },
   {
     title: 'SSH Honeypot Simulation',
     category: 'Cybersecurity / Threat Intelligence',
+    summary: 'Python SSH honeypot capturing brute-force attempts and attacker logs.',
     description:
-      'Built a Python-based SSH honeypot that emulates an SSH service, captures brute-force attempts, and logs attacker credentials and activity for threat analysis.',
+      'Built a Python-based SSH honeypot that emulates an SSH service, captures brute-force login attempts, and logs attacker credentials and activity for threat analysis.',
+    highlights: [
+      'Custom socket-based SSH service emulation in Python',
+      'Captures and logs attacker IPs, usernames, and password attempts',
+      'Designed for safe threat intelligence and intrusion study',
+    ],
+    image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80',
     stack: ['Python', 'SSH', 'Socket Programming', 'Logging'],
     github: 'https://github.com/Prabhanjan008/honeypot-simulation',
   },
   {
     title: 'Mini Certificate Authority (OpenSSL)',
     category: 'Cryptography / PKI',
+    summary: 'Local PKI & X.509 certificate signing with OpenSSL for HTTPS/TLS.',
     description:
       'Implemented a local Certificate Authority using OpenSSL to generate root keys, sign digital certificates, and demonstrate end-to-end HTTPS/TLS communication.',
+    highlights: [
+      'Root CA key generation and X.509 certificate signing via OpenSSL',
+      'Demonstrates chain-of-trust validation and HTTPS/TLS handshakes',
+      'Hands-on exploration of Public Key Infrastructure (PKI)',
+    ],
+    image: 'https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=900&q=80',
     stack: ['OpenSSL', 'PKI', 'X.509', 'HTTPS / TLS'],
     github: 'https://github.com/Prabhanjan008/mini-certificate-authority',
   },
   {
     title: 'Mario CTF Platform',
     category: 'Cybersecurity / CTF',
+    summary: 'Mario-themed CTF platform hosted during Chanakya University fest Ojas.',
     description:
       'Designed and built a Mario-themed Capture The Flag (CTF) challenge platform in Python for cybersecurity events hosted by Digital Verse Club (SANKETA) at Chanakya University.',
+    highlights: [
+      'Hands-on challenges covering Wireshark, SQLi, and Python bytecode',
+      'Hosted live during college fest Ojas across tech & non-tech departments',
+      'Custom challenge flow and participant engagement mechanics',
+    ],
+    image: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80',
     stack: ['Python', 'CTF', 'Web Security', 'Event Platform'],
     github: 'https://github.com/Prabhanjan008/Mario_CTF',
   },
   {
     title: 'LaneSight – Traffic Scene Understanding',
     category: 'Computer Vision / AI',
+    summary: 'Real-time lane and vehicle detection web app deployed live on Render.',
     description:
       'AI-powered traffic scene understanding web application for detecting lanes, vehicles, and road scene elements in real time, deployed live on Render.',
+    highlights: [
+      'Real-time lane and vehicle detection on road scenes',
+      'Interactive web interface deployed live on Render',
+      'End-to-end computer vision inference pipeline',
+    ],
+    image: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=900&q=80',
     stack: ['Python', 'Computer Vision', 'Deep Learning', 'Web App'],
     github: 'https://github.com/Prabhanjan008/lanesight-traffic-scene-understanding',
     demo: 'https://lanesight-traffic-scene-understanding.onrender.com/',
@@ -123,8 +182,15 @@ const PROJECTS: Project[] = [
   {
     title: 'ActivityLens',
     category: 'Analytics / Monitoring',
+    summary: 'Activity tracking and analytics tool for visualizing system patterns.',
     description:
       'Activity tracking and analysis tool designed to monitor, visualize, and surface actionable insights from user and system activity patterns.',
+    highlights: [
+      'Structured monitoring of user and system activity logs',
+      'Visualizes behavioral trends and anomalies clearly',
+      'Lightweight Python analytics pipeline',
+    ],
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80',
     stack: ['Python', 'Data Analytics', 'Monitoring'],
     github: 'https://github.com/Prabhanjan008/ActivityLens',
   },
@@ -252,11 +318,21 @@ export default function App() {
     return saved ? saved === 'dark' : true
   })
   const [mobileNavOpen, setMobileNavOpen] = useState(false)
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null)
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark)
     localStorage.setItem('theme', dark ? 'dark' : 'light')
   }, [dark])
+
+  useEffect(() => {
+    if (!selectedProject) return
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setSelectedProject(null)
+    }
+    document.addEventListener('keydown', onKeyDown)
+    return () => document.removeEventListener('keydown', onKeyDown)
+  }, [selectedProject])
 
   return (
     <div className='text-foreground relative min-h-screen transition-colors duration-300'>
@@ -607,61 +683,62 @@ export default function App() {
             </a>
           </div>
 
-          <div className='grid gap-6 md:grid-cols-2'>
+          <div className='grid gap-6 sm:grid-cols-2 lg:grid-cols-3'>
             {PROJECTS.map(project => (
               <article
                 key={project.title}
-                className='border-border bg-card hover:border-foreground/50 flex flex-col justify-between rounded-2xl border-2 p-6 transition-colors'
+                onClick={() => setSelectedProject(project)}
+                role='button'
+                tabIndex={0}
+                onKeyDown={e => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault()
+                    setSelectedProject(project)
+                  }
+                }}
+                className='border-border bg-card hover:border-foreground/60 group flex cursor-pointer flex-col overflow-hidden rounded-2xl border-2 transition-all hover:-translate-y-0.5'
               >
-                <div>
-                  <div className='mb-3 flex items-center justify-between gap-2'>
-                    <span className='text-muted-foreground text-xs font-medium'>{project.category}</span>
+                <div className='relative aspect-16/10 w-full overflow-hidden'>
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    loading='lazy'
+                    className='size-full object-cover transition-transform duration-500 group-hover:scale-105'
+                  />
+                  <div className='absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent' />
+                  <div className='absolute right-3 bottom-3 left-3 flex items-center justify-between gap-2'>
+                    <span className='rounded-full bg-black/70 px-2.5 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm'>
+                      {project.category}
+                    </span>
                     {project.status && (
-                      <span className='border-border bg-muted rounded-full border px-2.5 py-0.5 text-[11px] font-medium'>
+                      <span className='rounded-full bg-emerald-500/90 px-2.5 py-0.5 text-[11px] font-semibold text-white'>
                         {project.status}
                       </span>
                     )}
                   </div>
-                  <h3 className='text-lg font-semibold tracking-tight'>{project.title}</h3>
-                  <p className='text-muted-foreground mt-2 text-sm leading-relaxed'>{project.description}</p>
                 </div>
 
-                <div className='mt-5 space-y-4'>
-                  <div className='flex flex-wrap gap-1.5'>
-                    {project.stack.map(tech => (
-                      <span
-                        key={tech}
-                        className='border-border bg-background text-muted-foreground rounded-full border px-2.5 py-0.5 text-xs'
-                      >
-                        {tech}
-                      </span>
-                    ))}
+                <div className='flex flex-1 flex-col justify-between p-5'>
+                  <div>
+                    <h3 className='text-base font-semibold tracking-tight group-hover:underline'>{project.title}</h3>
+                    <p className='text-muted-foreground mt-1.5 line-clamp-2 text-xs leading-relaxed'>{project.summary}</p>
                   </div>
 
-                  {(project.github || project.demo) && (
-                    <div className='flex flex-wrap items-center gap-4'>
-                      {project.demo && (
-                        <a
-                          href={project.demo}
-                          target='_blank'
-                          rel='noreferrer'
-                          className='bg-primary text-primary-foreground inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-opacity hover:opacity-90'
-                        >
-                          Live Demo <ExternalLink className='size-3.5' />
-                        </a>
-                      )}
-                      {project.github && (
-                        <a
-                          href={project.github}
-                          target='_blank'
-                          rel='noreferrer'
-                          className='text-foreground hover:text-muted-foreground inline-flex items-center gap-1.5 text-sm font-medium transition-colors'
-                        >
-                          <Github className='size-4' /> Source Code <ExternalLink className='size-3.5' />
-                        </a>
-                      )}
-                    </div>
-                  )}
+                  <div className='mt-4 flex items-center justify-between gap-2 pt-2'>
+                    <span className='text-foreground text-xs font-medium'>View details →</span>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target='_blank'
+                        rel='noreferrer'
+                        onClick={e => e.stopPropagation()}
+                        aria-label={`${project.title} GitHub`}
+                        className='border-border bg-background hover:bg-muted inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium transition-colors'
+                      >
+                        <Github className='size-3.5' /> GitHub
+                      </a>
+                    )}
+                  </div>
                 </div>
               </article>
             ))}
@@ -805,6 +882,104 @@ export default function App() {
         </div>
       </footer>
       </div>
+
+      {/* Project Detail Modal */}
+      {selectedProject && (
+        <div
+          role='dialog'
+          aria-modal='true'
+          aria-labelledby='project-modal-title'
+          onClick={() => setSelectedProject(null)}
+          className='fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-sm'
+        >
+          <div
+            onClick={e => e.stopPropagation()}
+            className='border-border bg-card max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border-2 shadow-2xl'
+          >
+            <div className='relative aspect-16/9 w-full overflow-hidden'>
+              <img
+                src={selectedProject.image}
+                alt={selectedProject.title}
+                className='size-full object-cover'
+              />
+              <div className='absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent' />
+              <button
+                type='button'
+                onClick={() => setSelectedProject(null)}
+                aria-label='Close project details'
+                className='absolute top-3 right-3 inline-flex size-9 items-center justify-center rounded-full bg-black/70 text-white backdrop-blur-sm transition-colors hover:bg-black'
+              >
+                <X className='size-4' />
+              </button>
+              <div className='absolute right-5 bottom-4 left-5 flex flex-wrap items-center gap-2'>
+                <span className='rounded-full bg-black/75 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm'>
+                  {selectedProject.category}
+                </span>
+                {selectedProject.status && (
+                  <span className='rounded-full bg-emerald-500/90 px-3 py-1 text-xs font-semibold text-white'>
+                    {selectedProject.status}
+                  </span>
+                )}
+              </div>
+            </div>
+
+            <div className='space-y-5 p-6'>
+              <div>
+                <h3 id='project-modal-title' className='text-2xl font-bold tracking-tight'>
+                  {selectedProject.title}
+                </h3>
+                <p className='text-muted-foreground mt-2 text-sm leading-relaxed'>{selectedProject.description}</p>
+              </div>
+
+              <div>
+                <h4 className='mb-2 text-xs font-semibold tracking-wider uppercase'>Key Highlights</h4>
+                <ul className='text-muted-foreground list-disc space-y-1.5 pl-5 text-sm'>
+                  {selectedProject.highlights.map(item => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+
+              <div>
+                <h4 className='mb-2 text-xs font-semibold tracking-wider uppercase'>Tech Stack</h4>
+                <div className='flex flex-wrap gap-2'>
+                  {selectedProject.stack.map(tech => (
+                    <span
+                      key={tech}
+                      className='border-border bg-background text-foreground/85 rounded-full border px-3 py-1 text-xs font-medium'
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className='border-border flex flex-wrap items-center gap-3 border-t pt-4'>
+                {selectedProject.github && (
+                  <a
+                    href={selectedProject.github}
+                    target='_blank'
+                    rel='noreferrer'
+                    className='bg-primary text-primary-foreground inline-flex h-10 items-center gap-2 rounded-full px-5 text-sm font-medium transition-opacity hover:opacity-90'
+                  >
+                    <Github className='size-4' /> Source Code on GitHub <ExternalLink className='size-3.5' />
+                  </a>
+                )}
+                {selectedProject.demo && (
+                  <a
+                    href={selectedProject.demo}
+                    target='_blank'
+                    rel='noreferrer'
+                    className='border-border bg-background hover:bg-muted inline-flex h-10 items-center gap-2 rounded-full border px-5 text-sm font-medium transition-colors'
+                  >
+                    Live Demo <ExternalLink className='size-3.5' />
+                  </a>
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   )
 }
