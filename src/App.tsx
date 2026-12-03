@@ -246,6 +246,14 @@ const SKILL_GROUPS = [
 
 const CERTIFICATIONS = [
   {
+    title: 'Ethical Hacker',
+    issuer: 'Cisco Networking Academy',
+    url: 'https://www.credly.com/badges/f7fbf993-0c3d-4337-aeca-b5670feb4423/public_url',
+    skills: ['Penetration Testing', 'Vulnerability Scanning', 'Web & Network Exploitation', 'Post-Exploitation', 'Reporting'],
+    summary:
+      'Student-level credential covering methodological ethical hacking, information gathering, exploiting wired/wireless/web/cloud/IoT vulnerabilities, post-exploitation, and pentest reporting.',
+  },
+  {
     title: 'Networking Basics',
     issuer: 'Cisco Networking Academy',
     url: 'https://www.credly.com/badges/d173a3a3-337c-44ed-8583-87818a1a561a/public_url',
@@ -576,7 +584,7 @@ export default function App() {
             <h2 className='text-3xl font-bold tracking-tight sm:text-4xl'>Certifications</h2>
           </div>
 
-          <div className='grid gap-6 md:grid-cols-2'>
+          <div className='grid gap-6 md:grid-cols-3'>
             {CERTIFICATIONS.map(cert => (
               <a
                 key={cert.title}
