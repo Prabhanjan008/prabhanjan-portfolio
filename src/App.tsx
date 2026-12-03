@@ -704,35 +704,34 @@ export default function App() {
                     setSelectedProject(project)
                   }
                 }}
-                className='border-border bg-card hover:border-foreground/60 group flex cursor-pointer flex-col overflow-hidden rounded-2xl border-2 transition-all hover:-translate-y-0.5'
+                className='border-border bg-card hover:border-foreground/60 group flex cursor-pointer flex-col justify-between rounded-2xl border-2 p-5 transition-all hover:-translate-y-0.5'
               >
-                <div className='relative aspect-16/10 w-full overflow-hidden'>
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    loading='lazy'
-                    className='size-full object-cover transition-transform duration-500 group-hover:scale-105'
-                  />
-                  <div className='absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent' />
-                  <div className='absolute right-3 bottom-3 left-3 flex items-center justify-between gap-2'>
-                    <span className='rounded-full bg-black/70 px-2.5 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm'>
-                      {project.category}
-                    </span>
+                <div>
+                  <div className='mb-3 flex items-center justify-between gap-2'>
+                    <span className='text-muted-foreground text-xs font-medium'>{project.category}</span>
                     {project.status && (
-                      <span className='rounded-full bg-emerald-500/90 px-2.5 py-0.5 text-[11px] font-semibold text-white'>
+                      <span className='rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-500'>
                         {project.status}
                       </span>
                     )}
                   </div>
+                  <h3 className='text-base font-semibold tracking-tight group-hover:underline'>{project.title}</h3>
+                  <p className='text-muted-foreground mt-2 text-xs leading-relaxed'>{project.summary}</p>
                 </div>
 
-                <div className='flex flex-1 flex-col justify-between p-5'>
-                  <div>
-                    <h3 className='text-base font-semibold tracking-tight group-hover:underline'>{project.title}</h3>
-                    <p className='text-muted-foreground mt-1.5 line-clamp-2 text-xs leading-relaxed'>{project.summary}</p>
+                <div className='mt-5 space-y-3'>
+                  <div className='flex flex-wrap gap-1.5'>
+                    {project.stack.slice(0, 3).map(tech => (
+                      <span
+                        key={tech}
+                        className='border-border bg-background text-muted-foreground rounded-full border px-2.5 py-0.5 text-[11px]'
+                      >
+                        {tech}
+                      </span>
+                    ))}
                   </div>
 
-                  <div className='mt-4 flex items-center justify-between gap-2 pt-2'>
+                  <div className='border-border flex items-center justify-between gap-2 border-t pt-3'>
                     <span className='text-foreground text-xs font-medium'>View details →</span>
                     {project.github && (
                       <a
@@ -902,36 +901,30 @@ export default function App() {
         >
           <div
             onClick={e => e.stopPropagation()}
-            className='border-border bg-card max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border-2 shadow-2xl'
+            className='border-border bg-card max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border-2 p-6 shadow-2xl'
           >
-            <div className='relative aspect-16/9 w-full overflow-hidden'>
-              <img
-                src={selectedProject.image}
-                alt={selectedProject.title}
-                className='size-full object-cover'
-              />
-              <div className='absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent' />
-              <button
-                type='button'
-                onClick={() => setSelectedProject(null)}
-                aria-label='Close project details'
-                className='absolute top-3 right-3 inline-flex size-9 items-center justify-center rounded-full bg-black/70 text-white backdrop-blur-sm transition-colors hover:bg-black'
-              >
-                <X className='size-4' />
-              </button>
-              <div className='absolute right-5 bottom-4 left-5 flex flex-wrap items-center gap-2'>
-                <span className='rounded-full bg-black/75 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm'>
-                  {selectedProject.category}
-                </span>
-                {selectedProject.status && (
-                  <span className='rounded-full bg-emerald-500/90 px-3 py-1 text-xs font-semibold text-white'>
-                    {selectedProject.status}
+            <div className='space-y-5'>
+              <div className='flex items-start justify-between gap-4'>
+                <div className='flex flex-wrap items-center gap-2'>
+                  <span className='border-border bg-muted rounded-full border px-3 py-1 text-xs font-medium'>
+                    {selectedProject.category}
                   </span>
-                )}
+                  {selectedProject.status && (
+                    <span className='rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-500'>
+                      {selectedProject.status}
+                    </span>
+                  )}
+                </div>
+                <button
+                  type='button'
+                  onClick={() => setSelectedProject(null)}
+                  aria-label='Close project details'
+                  className='border-border bg-background hover:bg-muted inline-flex size-9 shrink-0 items-center justify-center rounded-full border transition-colors'
+                >
+                  <X className='size-4' />
+                </button>
               </div>
-            </div>
 
-            <div className='space-y-5 p-6'>
               <div>
                 <h3 id='project-modal-title' className='text-2xl font-bold tracking-tight'>
                   {selectedProject.title}
